@@ -47,7 +47,7 @@ namespace bilet_tekrar15.Areas.AdminPanel.Controllers
                 }
                 product.ImageURL = fileName;
             }
-             await _context.AddAsync(product);
+             await _context.products.AddAsync(product);
                 await _context.SaveChangesAsync();
             return RedirectToAction("Index");
 
